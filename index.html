@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>카운터</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; }
+        #count { font-size: 2em; margin: 20px; }
+        button { font-size: 1.2em; margin: 5px; padding: 10px 20px; }
+    </style>
+</head>
+<body>
+    <h1>카운터</h1>
+    <div id="count">0</div>
+    <button onclick="changeCount(-1)">-</button>
+    <button onclick="changeCount(1)">+</button>
+
+    <script>
+        let count = 0;
+        function changeCount(amount) {
+            count += amount;
+            document.getElementById('count').textContent = count;
+        }
+    </script>
+</body>
+</html>
